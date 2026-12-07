@@ -29,7 +29,7 @@ Factors' Prices and Technology Adoption: Evidence from the EU Agricultural Secto
 
 ## Policy Work
 
-[Navigating protectionism: the impact of US tariffs on Belgian firms](https://www.nbb.be/en/publications-research/all-publications/navigating-protectionism-impact-us-tariffs-belgian-firms) (joint with D. Essers)<br/>
+[Navigating protectionism: the impact of US tariffs on Belgian firms](https://www.nbb.be/en/publications-research/all-publications/navigating-protectionism-impact-us-tariffs-belgian-firms) (joint with [D. Essers](https://sites.google.com/site/dennisessers))<br/>
 *NBB Economic Review*, December 2026<br/>
 In media: [7sur7](https://www.7sur7.be/economie/les-droits-de-douane-pas-seuls-responsables-de-la-baisse-des-exportations-belges-aux-usa~a6a880ed/?referrer=https%3A%2F%2Fwww.google.com%2F), [Business AM](https://fr.businessam.be/les-droits-de-douane-americains-pesent-sur-les-exportations-belges-mais-nexpliquent-pas-entierement-ce-recul/), [La Libre](https://www.lalibre.be/dernieres-depeches/2026/12/03/droits-de-douane-les-droits-de-douane-pas-seuls-responsables-de-la-baisse-des-exportations-belges-aux-usa-PEIXBGNTXNFNHC7445YMD5GYME/)
 
